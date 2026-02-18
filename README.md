@@ -1,5 +1,7 @@
 # Tokamak Network Agent Skills
 
+**English** | [한국어](README.ko.md)
+
 AI agent skills for developing on the [Tokamak Network](https://tokamak.network) ecosystem. Provides domain-specific knowledge for TON staking, Thanos L2 rollups, smart contract patterns, and more.
 
 Built on the [Agent Skills](https://github.com/vercel-labs/skills) specification. Works with Claude Code, Cursor, Copilot, and 27+ other AI coding agents.

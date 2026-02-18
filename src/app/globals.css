@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #09090b;
+  --card: #18181b;
+  --border: #27272a;
+}
+
+body {
+  background: var(--bg);
+  color: #fafafa;
+}
+
+/* Syntax highlighting - Atom One Dark */
+.hljs {
+  background: #1e1e2e !important;
+  color: #cdd6f4;
+  padding: 1rem !important;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+}
+.hljs-keyword,
+.hljs-selector-tag { color: #cba6f7; }
+.hljs-string,
+.hljs-attr { color: #a6e3a1; }
+.hljs-number,
+.hljs-literal { color: #fab387; }
+.hljs-comment { color: #6c7086; }
+.hljs-built_in { color: #89dceb; }
+.hljs-function .hljs-title { color: #89b4fa; }
+.hljs-type,
+.hljs-title.class_ { color: #f9e2af; }
+
+/* Prose overrides for dark theme */
+.prose-skill {
+  --tw-prose-body: #d4d4d8;
+  --tw-prose-headings: #fafafa;
+  --tw-prose-links: #60a5fa;
+  --tw-prose-bold: #fafafa;
+  --tw-prose-code: #e2e8f0;
+  --tw-prose-pre-bg: #1e1e2e;
+  --tw-prose-th-borders: #3f3f46;
+  --tw-prose-td-borders: #27272a;
+}
+
+.prose-skill :where(code):not(:where(pre *)) {
+  background: #27272a;
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+  font-weight: 500;
+}
+
+.prose-skill :where(code):not(:where(pre *))::before,
+.prose-skill :where(code):not(:where(pre *))::after {
+  content: none;
+}
+
+.prose-skill :where(table) {
+  font-size: 0.875rem;
+}
+
+.prose-skill :where(th) {
+  background: #1e1e2e;
+}
+
+.prose-skill :where(tr):nth-child(even) {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.prose-skill :where(a) {
+  text-decoration: none;
+}
+.prose-skill :where(a):hover {
+  text-decoration: underline;
+}
+
+/* Glow effect */
+.glow-blue {
+  box-shadow: 0 0 60px rgba(59, 108, 246, 0.15);
+}

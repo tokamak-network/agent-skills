@@ -1,0 +1,32 @@
+{
+  "network": "mainnet",
+  "chainId": 1,
+  "tokens": {
+    "TON": {
+      "address": "0x2be5e8c109e2197D077D13A82dAead6a9b3433C5",
+      "decimals": 18,
+      "symbol": "TON",
+      "name": "Tokamak Network Token"
+    },
+    "WTON": {
+      "address": "0xc4A11aaf6ea915Ed7Ac194161d2fC9384F15bff2",
+      "decimals": 27,
+      "symbol": "WTON",
+      "name": "Wrapped TON"
+    }
+  },
+  "staking": {
+    "SeigManagerProxy": "0x0b55a0f463b6defb81c6063973763951712d0e5f",
+    "DepositManagerProxy": "0x0b58ca72b12f01fc05f8f252e226f3e2089bd00e",
+    "Layer2RegistryProxy": "0x0b3E174A2170083e770D5d4Cf56774D221b7063e",
+    "PowerTONProxy": "0x970298189050aBd4dc4F119ccae14ee145ad9371"
+  },
+  "bridge": {
+    "L1CrossTradeProxy": "0x23DDf582c26Da5FDb7514aD22e7D74A369faD117"
+  },
+  "notes": {
+    "proxy_pattern": "All *Proxy addresses delegate to corresponding *Logic contracts. Use Proxy address for calls, Logic ABI for encoding.",
+    "wton_decimals": "WTON uses 27 decimals (RAY). Always use formatUnits(value, 27), never formatEther.",
+    "implementation_slot": "EIP-1967: 0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "tokens": {
+    "TON": {
+      "address": "0xa30fe40285b8f5c0457dbc3b7c8a280373c40044",
+      "decimals": 18,
+      "symbol": "TON",
+      "name": "Tokamak Network Token (Sepolia)"
+    },
+    "WTON": {
+      "address": "0x79e0d92670106c85e9067b56b8f674340dca0bbd",
+      "decimals": 27,
+      "symbol": "WTON",
+      "name": "Wrapped TON (Sepolia)"
+    }
+  },
+  "staking": {
+    "SeigManagerProxy": "0x2320542ae933FbAdf8f5B97cA348c7CeDA90fAd7",
+    "DepositManagerProxy": "0x90ffcc7F168DceDBEF1Cb6c6eB00cA73F922956F"
+  },
+  "notes": {
+    "proxy_pattern": "All *Proxy addresses delegate to corresponding *Logic contracts. Use Proxy address for calls, Logic ABI for encoding.",
+    "wton_decimals": "WTON uses 27 decimals (RAY). Always use formatUnits(value, 27), never formatEther.",
+    "testnet_warning": "Sepolia addresses may change. Verify against docs.tokamak.network before production use."
+  }
+}

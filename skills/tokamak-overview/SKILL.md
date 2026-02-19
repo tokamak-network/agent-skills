@@ -47,6 +47,7 @@ Use this table to find the right skill for your task:
 | Query staking balance, seigniorage math, WTON decimals | **ton-staking** |
 | Contract addresses, proxy pattern, TON↔WTON conversion | **tokamak-contracts** |
 | Thanos L2 development, monorepo navigation, OP Stack diffs | **thanos-l2** |
+| zk-EVM pipeline, Synthesizer, QAP compiler, Circom, zk-SNARK | **zk-evm** |
 | CrossTrade fast withdrawal integration | **cross-trade** (coming soon) |
 | DAO agenda creation, voting, governance | **dao-governance** (coming soon) |
 

@@ -42,6 +42,7 @@ npx skills add tokamak-network/skills --all -a claude-code
 | **ton-staking** | TON/WTON staking, seigniorage, SeigManager/DepositManager |
 | **tokamak-contracts** | Contract addresses, proxy patterns, TON/WTON conversion |
 | **thanos-l2** | Thanos L2 (OP Stack fork) development and monorepo navigation |
+| **zk-evm** | Tokamak zk-EVM pipeline: Synthesizer, QAP compiler, prover, verifier |
 | **cross-trade** | CrossTrade fast withdrawal protocol (coming soon) |
 | **dao-governance** | DAO agenda creation and governance (coming soon) |
 
@@ -87,6 +88,9 @@ skills/
 │   ├── references/
 │   └── scripts/
 ├── thanos-l2/              # Thanos L2 development
+│   ├── SKILL.md
+│   └── references/
+├── zk-evm/                 # zk-EVM pipeline (Synthesizer, prover)
 │   ├── SKILL.md
 │   └── references/
 ├── cross-trade/            # Fast withdrawals (coming soon)

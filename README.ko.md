@@ -42,6 +42,7 @@ npx skills add tokamak-network/skills --all -a claude-code
 | **ton-staking** | TON/WTON 스테이킹, 시뇨리지, SeigManager/DepositManager |
 | **tokamak-contracts** | 컨트랙트 주소, 프록시 패턴, TON/WTON 변환 |
 | **thanos-l2** | Thanos L2 (OP Stack 포크) 개발 및 모노레포 탐색 |
+| **zk-evm** | Tokamak zk-EVM 파이프라인: Synthesizer, QAP 컴파일러, 증명자, 검증자 |
 | **cross-trade** | CrossTrade 즉시 출금 프로토콜 (준비 중) |
 | **dao-governance** | DAO 안건 생성 및 거버넌스 (준비 중) |
 
@@ -87,6 +88,9 @@ skills/
 │   ├── references/
 │   └── scripts/
 ├── thanos-l2/              # Thanos L2 개발
+│   ├── SKILL.md
+│   └── references/
+├── zk-evm/                 # zk-EVM 파이프라인 (Synthesizer, 증명자)
 │   ├── SKILL.md
 │   └── references/
 ├── cross-trade/            # 즉시 출금 (준비 중)

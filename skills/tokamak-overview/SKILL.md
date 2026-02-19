@@ -89,6 +89,20 @@ npm install @tokamak-network/tokamak-staking-lib
 
 For general Ethereum knowledge (Solidity patterns, EVM internals, Foundry/Hardhat usage), install [ethereum-wingman](https://github.com/austintgriffith/ethereum-wingman) as a complementary base layer. Tokamak skills focus on Tokamak-specific domain knowledge.
 
+## Setup: Install Core Rules to CLAUDE.md
+
+For maximum reliability, install core Tokamak rules directly into CLAUDE.md so they are **always loaded** (not dependent on skill activation):
+
+```bash
+# Project-level (recommended, version-controlled with your repo)
+bash /mnt/skills/user/tokamak-overview/scripts/setup.sh --project
+
+# Global (applies to all your projects)
+bash /mnt/skills/user/tokamak-overview/scripts/setup.sh --global
+```
+
+This is idempotent — safe to run multiple times. It adds key rules (WTON decimals, proxy pattern, contract addresses) that the agent should always know.
+
 ## Key Links
 
 - Docs: https://docs.tokamak.network

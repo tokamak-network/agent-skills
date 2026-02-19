@@ -9,11 +9,17 @@ Built on the [Agent Skills](https://github.com/vercel-labs/skills) specification
 ## Quick Start
 
 ```bash
-# Install all Tokamak skills
-npx skills add tokamak-network/skills --all -a claude-code
+# 1. Install all Tokamak skills
+npx skills add tokamak-network/agent-skills --all -a claude-code
 
-# Install a specific skill
-npx skills add tokamak-network/skills --skill ton-staking -a claude-code
+# 2. Install core rules into CLAUDE.md (always loaded, 100% reliable)
+bash ~/.claude/skills/tokamak-overview/scripts/setup.sh --project
+```
+
+Install a specific skill only:
+
+```bash
+npx skills add tokamak-network/agent-skills --skill ton-staking -a claude-code
 ```
 
 ### Recommended: Pair with ethskills (base layer)

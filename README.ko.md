@@ -9,11 +9,17 @@
 ## 빠른 시작
 
 ```bash
-# 모든 Tokamak 스킬 설치
-npx skills add tokamak-network/skills --all -a claude-code
+# 1. 모든 Tokamak 스킬 설치
+npx skills add tokamak-network/agent-skills --all -a claude-code
 
-# 특정 스킬만 설치
-npx skills add tokamak-network/skills --skill ton-staking -a claude-code
+# 2. 핵심 규칙을 CLAUDE.md에 설치 (항상 로드, 100% 확실)
+bash ~/.claude/skills/tokamak-overview/scripts/setup.sh --project
+```
+
+특정 스킬만 설치:
+
+```bash
+npx skills add tokamak-network/agent-skills --skill ton-staking -a claude-code
 ```
 
 ### 권장: ethskills (베이스 레이어)와 함께 사용

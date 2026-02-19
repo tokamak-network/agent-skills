@@ -43,6 +43,9 @@ npx skills add tokamak-network/skills --all -a claude-code
 | **tokamak-contracts** | Contract addresses, proxy patterns, TON/WTON conversion |
 | **thanos-l2** | Thanos L2 (OP Stack fork) development and monorepo navigation |
 | **zk-evm** | Tokamak zk-EVM pipeline: Synthesizer, QAP compiler, prover, verifier |
+| **private-app-channels** | L2 state channels with ZK proof verification (channel lifecycle) |
+| **dust-protocol** | Stealth transfers, privacy swaps, DustPool, .tok names |
+| **tonstarter** | TONStarter launchpad, TOS/sTOS/LTOS tokens, IDO (deprecated) |
 | **cross-trade** | CrossTrade fast withdrawal protocol (coming soon) |
 | **dao-governance** | DAO agenda creation and governance (coming soon) |
 
@@ -91,6 +94,15 @@ skills/
 │   ├── SKILL.md
 │   └── references/
 ├── zk-evm/                 # zk-EVM pipeline (Synthesizer, prover)
+│   ├── SKILL.md
+│   └── references/
+├── private-app-channels/   # L2 state channels with ZK proofs
+│   ├── SKILL.md
+│   └── references/
+├── dust-protocol/          # Stealth transfers & privacy swaps
+│   ├── SKILL.md
+│   └── references/
+├── tonstarter/             # TONStarter launchpad (deprecated)
 │   ├── SKILL.md
 │   └── references/
 ├── cross-trade/            # Fast withdrawals (coming soon)

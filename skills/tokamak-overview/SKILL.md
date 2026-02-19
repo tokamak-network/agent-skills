@@ -48,6 +48,9 @@ Use this table to find the right skill for your task:
 | Contract addresses, proxy pattern, TON↔WTON conversion | **tokamak-contracts** |
 | Thanos L2 development, monorepo navigation, OP Stack diffs | **thanos-l2** |
 | zk-EVM pipeline, Synthesizer, QAP compiler, Circom, zk-SNARK | **zk-evm** |
+| L2 state channels, channel lifecycle, BridgeCore, ZK channel proofs | **private-app-channels** |
+| Stealth transfers, privacy swaps, DustPool, .tok names, ERC-5564 | **dust-protocol** |
+| TONStarter launchpad, TOS/sTOS/LTOS, IDO, bond market | **tonstarter** |
 | CrossTrade fast withdrawal integration | **cross-trade** (coming soon) |
 | DAO agenda creation, voting, governance | **dao-governance** (coming soon) |
 

@@ -43,6 +43,9 @@ npx skills add tokamak-network/skills --all -a claude-code
 | **tokamak-contracts** | 컨트랙트 주소, 프록시 패턴, TON/WTON 변환 |
 | **thanos-l2** | Thanos L2 (OP Stack 포크) 개발 및 모노레포 탐색 |
 | **zk-evm** | Tokamak zk-EVM 파이프라인: Synthesizer, QAP 컴파일러, 증명자, 검증자 |
+| **private-app-channels** | ZK 증명 기반 L2 상태 채널 (채널 라이프사이클) |
+| **dust-protocol** | 스텔스 전송, 프라이버시 스왑, DustPool, .tok 이름 |
+| **tonstarter** | TONStarter 런치패드, TOS/sTOS/LTOS 토큰, IDO (지원 종료) |
 | **cross-trade** | CrossTrade 즉시 출금 프로토콜 (준비 중) |
 | **dao-governance** | DAO 안건 생성 및 거버넌스 (준비 중) |
 
@@ -91,6 +94,15 @@ skills/
 │   ├── SKILL.md
 │   └── references/
 ├── zk-evm/                 # zk-EVM 파이프라인 (Synthesizer, 증명자)
+│   ├── SKILL.md
+│   └── references/
+├── private-app-channels/   # ZK 증명 기반 L2 상태 채널
+│   ├── SKILL.md
+│   └── references/
+├── dust-protocol/          # 스텔스 전송 & 프라이버시 스왑
+│   ├── SKILL.md
+│   └── references/
+├── tonstarter/             # TONStarter 런치패드 (지원 종료)
 │   ├── SKILL.md
 │   └── references/
 ├── cross-trade/            # 즉시 출금 (준비 중)

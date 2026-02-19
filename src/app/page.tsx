@@ -174,7 +174,10 @@ export default function Home() {
             Contributing
           </h2>
           <p className="mb-10 max-w-lg text-sm text-zinc-500">
-            Add your skill to the package via Pull Request.
+            Add your skill to the package via Pull Request.{" "}
+            <a href="/contribute" className="text-tokamak-400 hover:underline">
+              Full guide &rarr;
+            </a>
           </p>
           <div className="grid gap-px overflow-hidden rounded-xl border border-zinc-800 bg-zinc-800 sm:grid-cols-4">
             {[

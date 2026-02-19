@@ -18,6 +18,12 @@ export default function Header() {
         </Link>
         <nav className="flex items-center gap-5">
           <Link
+            href="/contribute"
+            className="text-sm text-zinc-400 transition-colors hover:text-zinc-200"
+          >
+            Contribute
+          </Link>
+          <Link
             href="https://docs.tokamak.network"
             target="_blank"
             rel="noopener noreferrer"
